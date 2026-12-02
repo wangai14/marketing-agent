@@ -1,0 +1,20 @@
+{
+  "name": "marketing-agent-local",
+  "interface": {
+    "displayName": "Marketing Agent Local"
+  },
+  "plugins": [
+    {
+      "name": "marketing-agent-windsor",
+      "source": {
+        "source": "local",
+        "path": "./plugins/marketing-agent-windsor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Business & Operations"
+    }
+  ]
+}

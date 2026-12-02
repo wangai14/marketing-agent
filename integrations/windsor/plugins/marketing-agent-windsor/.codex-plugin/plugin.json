@@ -1,0 +1,17 @@
+{
+  "name": "marketing-agent-windsor",
+  "version": "0.1.0",
+  "description": "Adapted Marketing Agent analysis playbooks using the installed Windsor.ai connector. Read-only; no GoMarble account or separate MCP registration.",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Marketing Agent for Windsor.ai",
+    "shortDescription": "Marketing Agent playbooks with Windsor.ai data",
+    "category": "Business & Operations",
+    "defaultPrompt": [
+      "用 Marketing Agent Windsor，只读诊断过去 7 天的投放变化。",
+      "用 Marketing Agent Windsor 检查广告素材疲劳。",
+      "用 Marketing Agent Windsor 生成跨渠道投放周报。"
+    ]
+  }
+}
